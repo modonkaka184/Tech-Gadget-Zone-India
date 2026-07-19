@@ -1,0 +1,9 @@
+{
+  "files.exclude": {
+    "**/.git": false,
+    "*git init git add . git commit -m \"Initial commit\" git branch -M main git remote add origin https://github.com/আপনার-ইউজারনেম/Tech-Gadget-Zone-India.git git push -u origin main*/.git": true,
+    "git init git add . git commit -m \"Initial commit\" git branch -M main git remote add origin https://github.com/আপনার-ইউজারনেম/Tech-Gadget-Zone-India.git git push -u origin main": true
+  },
+  "search.useParentIgnoreFiles": true,
+  "search.useGlobalIgnoreFiles": true
+}
